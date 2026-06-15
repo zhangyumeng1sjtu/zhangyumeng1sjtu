@@ -12,7 +12,7 @@ My research focuses on developing machine learning and generative AI methods to 
 - AI for precision immunotherapy
 
 ## Recent Projects
-- [TCRDiff](): Generative design of antigen-specific T-cell receptor sequences with a conditional diffusion model. [![Github](https://img.shields.io/github/stars/zhangyumeng1sjtu/TCRDiff.svg?style=social&label=Stars)](https://github.com/zhangyumeng1sjtu/TCRDiff)
+- [TCRDiff](https://doi.org/10.64898/2026.06.10.730756): Generative design of antigen-specific T-cell receptor sequences with a conditional diffusion model. [![Github](https://img.shields.io/github/stars/zhangyumeng1sjtu/TCRDiff.svg?style=social&label=Stars)](https://github.com/zhangyumeng1sjtu/TCRDiff)
 - [UniAIR](https://www.nature.com/articles/s42256-026-01243-7): Generalizable mutation-effect prediction across adaptive immune recognition via unified multimodal framework. [![Github](https://img.shields.io/github/stars/hanrthu/UniAIR.svg?style=social&label=Stars)](https://github.com/hanrthu/UniAIR)
 - [ImmuScope](https://www.nature.com/articles/s42256-025-01073-z): Self-iterative multiple-instance learning enables the prediction of CD4+ T cell immunogenic epitopes. [![Github](https://img.shields.io/github/stars/shenlongchen/ImmuScope.svg?style=social&label=Stars)](https://github.com/shenlongchen/ImmuScope)
 - [EPACT](https://www.nature.com/articles/s42256-024-00913-8): Epitope-anchored contrastive transfer learning for paired CD8+ T cell receptor–antigen recognition. [![Github](https://img.shields.io/github/stars/zhangyumeng1sjtu/EPACT.svg?style=social&label=Stars)](https://github.com/zhangyumeng1sjtu/EPACT)
